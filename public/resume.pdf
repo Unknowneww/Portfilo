@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 3294 >> stream
+0.31 0.27 0.90 rg 50 706 512 1.2 re f
+0 0 0 rg
+BT /F2 18 Tf 50 750 Td (DHRUV KUMAR SINGH) Tj ET
+BT /F1 11 Tf 50 732 Td (AI/ML and Full Stack Developer  |  Bangalore, Karnataka) Tj ET
+BT /F1 9.5 Tf 50 716 Td (Email: dhruvsingh0721@gmail.com  |  github.com/dhruvkumarsingh  |  linkedin.com/in/dhruvkumarsingh) Tj ET
+BT /F2 11.5 Tf 50 690 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9.5 Tf 50 674 Td (Computer Science & Engineering \(AI & ML\) undergraduate at REVA University with strong foundations in) Tj ET
+BT /F1 9.5 Tf 50 661 Td (Python, JavaScript, and AI-powered application development. Experienced in building full-stack) Tj ET
+BT /F1 9.5 Tf 50 648 Td (applications with React.js, Next.js, and FastAPI, designing RESTful APIs and NLP-driven features.) Tj ET
+BT /F1 9.5 Tf 50 635 Td (Seeking an AI/ML or Full Stack internship to contribute to production-ready systems.) Tj ET
+BT /F2 11.5 Tf 50 608 Td (EDUCATION) Tj ET
+BT /F2 10 Tf 50 592 Td (Bachelor of Technology in Computer Science & Engineering \(AI & ML\)) Tj ET
+BT /F1 9.5 Tf 50 579 Td (REVA University, Bangalore, Karnataka  |  2026 - 2029 \(Currently Pursuing\)) Tj ET
+BT /F2 10 Tf 50 561 Td (Diploma in Computer Science & Engineering \(Previous Degree\)) Tj ET
+BT /F1 9.5 Tf 50 548 Td (Completed prior to B.Tech  |  CGPA: 8.4 / 10) Tj ET
+BT /F2 11.5 Tf 50 521 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9.5 Tf 50 505 Td (Languages: Python, JavaScript, Java) Tj ET
+BT /F1 9.5 Tf 50 492 Td (Frameworks & Libraries: React.js, Next.js, FastAPI, NLP libraries) Tj ET
+BT /F1 9.5 Tf 50 479 Td (Databases & DevOps: MySQL, MongoDB, Git, GitHub, Docker) Tj ET
+BT /F1 9.5 Tf 50 466 Td (Core Concepts: Data Structures & Algorithms, RESTful APIs, Operating Systems) Tj ET
+BT /F2 11.5 Tf 50 439 Td (PROJECTS) Tj ET
+BT /F2 10 Tf 50 423 Td (AI-Powered Code Review & Optimization Platform \(Next.js, FastAPI, Python, MongoDB, Docker\)) Tj ET
+BT /F1 9.5 Tf 50 410 Td (- Built a full-stack AI platform analyzing and improving code quality across Java, Python, and JS.) Tj ET
+BT /F1 9.5 Tf 50 397 Td (- Applied rule-based and NLP techniques for code smell detection, scoring, and Docker deployment.) Tj ET
+BT /F2 10 Tf 50 378 Td (AI Code Review Assistant \(JavaScript, FastAPI, Python, REST APIs\)) Tj ET
+BT /F1 9.5 Tf 50 365 Td (- Engineered a FastAPI backend with a rule-based engine detecting anti-patterns via low-latency APIs.) Tj ET
+BT /F2 10 Tf 50 346 Td (Invoice & Quotation Generator System \(Python, React.js, Next.js, MySQL, MongoDB, Git\)) Tj ET
+BT /F1 9.5 Tf 50 333 Td (- Developed a responsive full-stack billing application to create, manage, and export invoices.) Tj ET
+BT /F2 10 Tf 50 314 Td (SpendWise: Expense Tracker & TaskNest: To-Do List \(HTML, CSS, JavaScript, localStorage\)) Tj ET
+BT /F1 9.5 Tf 50 301 Td (- Implemented client-side CRUD workflows, category budget summaries, and task filtering.) Tj ET
+BT /F2 11.5 Tf 50 274 Td (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+BT /F1 9.5 Tf 50 258 Td (- Full Stack Development Certification - JB Portals) Tj ET
+BT /F1 9.5 Tf 50 245 Td (- Testing and Automation Testing Certification - JB Portals) Tj ET
+BT /F1 9.5 Tf 50 232 Td (- Active Member, Technical Club at Dayananda Sagar University) Tj ET
+BT /F1 9.5 Tf 50 219 Td (- Regular Participant in National-Level Online Hackathons on Unstop) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+3741
+%%EOF

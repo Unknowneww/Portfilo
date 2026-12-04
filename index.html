@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dhruv Kumar Singh — AI/ML &amp; Full Stack Developer</title>
+    <meta name="description" content="Personal portfolio of Dhruv Kumar Singh, Computer Science & Engineering (AI & ML) undergraduate at REVA University building AI-powered applications with Python, JavaScript, React, Next.js, and FastAPI." />
+    <meta property="og:title" content="Dhruv Kumar Singh — AI/ML &amp; Full Stack Developer" />
+    <meta property="og:description" content="Building AI-powered applications with Python, JavaScript, React.js, Next.js, and FastAPI." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 antialiased selection:bg-[#4F46E5]/15 selection:text-[#4F46E5] dark:bg-[#0B1120] dark:text-slate-100 dark:selection:bg-[#14B8A6]/20 dark:selection:text-[#14B8A6]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
